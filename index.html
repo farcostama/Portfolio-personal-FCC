@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Personal portfolio of Farcos Tama — Full-Stack Web Developer." />
+    <title>Farcos Tama — Full-Stack Web Developer</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Skip link -->
+    <a class="skip-link" href="#welcome-section">Skip to content</a>
+
+    <!-- ===== NAVBAR (glassy, elevated, a11y-first) ===== -->
+    <nav id="navbar" aria-label="Primary">
+      <div class="nav-container">
+        <a href="#welcome-section" class="brand" aria-label="Go to home">Farcos Tama</a>
+
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation" aria-controls="mobile-menu" />
+        <label for="nav-toggle" class="hamburger" aria-hidden="true"> <span></span><span></span><span></span> </label>
+
+        <ul id="mobile-menu" class="nav-links">
+          <li><a class="nav-link" href="#welcome-section">Home</a></li>
+          <li><a class="nav-link" href="#about">About</a></li>
+          <li><a class="nav-link" href="#projects">Projects</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+        <label for="nav-toggle" class="nav-scrim" aria-hidden="true"></label>
+      </div>
+    </nav>
+
+    <!-- ===== HERO / WELCOME ===== -->
+    <header id="welcome-section" class="section hero" role="banner">
+      <div class="container hero-inner">
+        <div class="hero-media">
+          <img class="avatar" src="img/profile-pict.png" alt="" loading="lazy" />
+        </div>
+
+        <div class="hero-copy">
+          <p class="eyebrow">Full-Stack Web Developer</p>
+          <h1 class="title">Farcos Tama</h1>
+          <p class="subtitle">Student | Web Developer</p>
+
+          <div class="cta-row">
+            <!-- GitHub (wajib: id="profile-link", open new tab) -->
+            <a id="profile-link" href="https://github.com/farcostama" target="_blank" rel="noopener" class="btn github-btn" aria-label="Open GitHub profile in a new tab">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="18" height="18" aria-hidden="true" focusable="false">
+                <path
+                  fill="currentColor"
+                  d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38
+              0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53
+              .63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95
+              0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.56 7.56 0 0 1 4 0c1.53-1.03 2.2-.82 2.2-.82
+              .44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48
+              0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"
+                />
+              </svg>
+              GitHub
+            </a>
+
+            <!-- View Projects -->
+            <a href="#projects" class="btn btn-ghost">View Projects</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Decorative background layers -->
+      <div class="hero-bg hero-orbs" aria-hidden="true"></div>
+      <svg class="wave" viewBox="0 0 1440 180" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0,80 C240,140 480,20 720,60 C960,100 1200,180 1440,120 L1440,180 L0,180 Z"></path>
+      </svg>
+    </header>
+
+    <!-- ===== ABOUT ===== -->
+    <section id="about" class="section about">
+      <div class="container narrow">
+        <h2 class="section-title">About Me</h2>
+        <p class="lead">I’m a Full‑Stack Web Developer specializing in the MERN stack (MongoDB, Express.js, React, Node.js). I design reactive, accessible UIs, secure REST/GraphQL APIs, and end‑to‑end architectures that scale.</p>
+        <p>
+          Beyond JavaScript/TypeScript, I’m proficient in Go and PHP. With Go I build high‑performance services (concurrency, gRPC, workers) and efficient data pipelines; with PHP I deliver modern back‑ends (Composer/PSR standards, testing)
+          and robust database/caching integrations. Comfortable with Git, CI/CD, containers, and clean‑code practices.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section id="projects" class="section projects">
+      <div class="container">
+        <h2 class="section-title">My Projects</h2>
+
+        <div class="grid">
+          <!-- Card 1 -->
+          <article class="card project-tile ratio-16x9">
+            <div class="card-media">
+              <img src="img/survey-pict-card.png" alt="Survey Form preview" loading="lazy" decoding="async" />
+              <span class="media-overlay"></span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Build a Survey Form</h3>
+              <p class="card-text">A user-friendly survey with accessible labels, required field validation, responsive layout, and clear error states.</p>
+              <a class="btn small" href="https://farcostama.github.io/Survey-Form-fCC/" target="_blank" rel="noopener">Detail Project →</a>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="card project-tile ratio-16x9">
+            <div class="card-media">
+              <img src="img/tribute-pict-card.png" alt="Tribute Page preview" loading="lazy" decoding="async" />
+              <span class="media-overlay"></span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Build a Tribute Page</h3>
+              <p class="card-text">A clean tribute page with semantic sections, responsive typography, and anchored navigation for the biography.</p>
+              <a class="btn small" href=" https://farcostama.github.io/Tribute-Page-fCC/" target="_blank" rel="noopener">Detail Project →</a>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="card project-tile ratio-16x9">
+            <div class="card-media">
+              <img src="img/technical-pict-card.png" alt="Technical Documentation Page preview" loading="lazy" decoding="async" />
+              <span class="media-overlay"></span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Build a Technical Documentation Page</h3>
+              <p class="card-text">Developer-style documentation with a sticky sidebar, sectioned content, code blocks, and smooth anchor scrolling.</p>
+              <a class="btn small" href="https://farcostama.github.io/Technical-Docs-GO/" target="_blank" rel="noopener">Detail Project →</a>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="card project-tile ratio-16x9">
+            <div class="card-media">
+              <img src="img/landing-pict-card.png" alt="Product Landing Page preview" loading="lazy" decoding="async" />
+              <span class="media-overlay"></span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Build a Product Landing Page</h3>
+              <p class="card-text">A marketing-ready landing page with a bold hero, persuasive copy, feature grid, and prominent call-to-action.</p>
+              <a class="btn small" href="https://farcostama.github.io/LandingPage-fCC/" target="_blank" rel="noopener">Detail Project →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="section contact">
+      <div class="container narrow">
+        <h2 class="section-title">Contact Me</h2>
+        <form class="form" action="#" method="post" novalidate>
+          <div class="field">
+            <label for="name">Nama Lengkap</label>
+            <input id="name" name="name" type="text" placeholder="Nama lengkap" required />
+            <small class="hint">Wajib diisi.</small>
+          </div>
+
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="email@example.com" required inputmode="email" />
+            <small class="hint">Kami tidak akan membagikan email Anda.</small>
+          </div>
+
+          <div class="field">
+            <label for="message">Pesan</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tulis pesanmu..." required></textarea>
+          </div>
+
+          <button class="btn" type="submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>Created by Farcos Tama</p>
+    </footer>
+  </body>
+</html>
